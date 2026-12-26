@@ -1,3 +1,6 @@
+### https://simraceengineer.com/
+
+```markdown
 # Sim Race Engineer Local
 
 Aplicación **local-first**, modular y multi-simulador de **ingeniero de carrera, coach por curva, overlays en vivo, radio por voz con IA, bitácora de setups y modo equipo** para sim-racing en Windows 11.
@@ -42,30 +45,32 @@ Por defecto, la app funciona en local y **nada sale de tu PC sin que lo actives 
 ## Inicio rápido (Windows / PowerShell)
 
 1. Crea tu configuración local a partir del ejemplo:
-   powershell
+   ```powershell
    Copy-Item config\settings.example.json config\settings.json
 
-
+```
 
 2. Instala dependencias (Python 3.11+):
-powershell
+```powershell
 pip install -e ".[dev]"
 
-
+```
 
 
 3. Ejecuta las comprobaciones del proyecto:
-powershell
+```powershell
 pytest
 mypy
 node --check src/web/app.js
 
-
+```
 
 
 4. Arranca el servidor local:
-powershell
+```powershell
 python src/server/ws_server.py
+
+```
 
 
 5. Abre en tu navegador u OBS:
@@ -84,9 +89,10 @@ python src/server/ws_server.py
 
 ## Empaquetado (Instalador Windows)
 
-powershell
+```powershell
 powershell -ExecutionPolicy Bypass -File packaging\build_installer.ps1
 
+```
 
 ## Documentación técnica
 
@@ -98,5 +104,10 @@ powershell -ExecutionPolicy Bypass -File packaging\build_installer.ps1
 * **Web:** [https://simraceengineer.com](https://simraceengineer.com)
 * **Contacto:** `contacto@simraceengineer.com`
 
-
 ## Licencia
+
+Todos los derechos reservados (o sustituye esta línea por tu licencia elegida, p. ej. MIT).
+
+
+
+```
