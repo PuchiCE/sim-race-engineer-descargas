@@ -1,5 +1,3 @@
-Aquí tienes la versión limpia del `README.md` lista para copiar y pegar en el repositorio público.
-
 # Sim Race Engineer Local
 
 Aplicación **local-first**, modular y multi-simulador de **ingeniero de carrera, coach por curva, overlays en vivo, radio por voz con IA, bitácora de setups y modo equipo** para sim-racing en Windows 11.
