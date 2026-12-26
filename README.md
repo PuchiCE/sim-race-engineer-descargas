@@ -1,6 +1,3 @@
-### https://simraceengineer.com/
-
-```markdown
 # Sim Race Engineer Local
 
 Aplicación **local-first**, modular y multi-simulador de **ingeniero de carrera, coach por curva, overlays en vivo, radio por voz con IA, bitácora de setups y modo equipo** para sim-racing en Windows 11.
@@ -47,67 +44,53 @@ Por defecto, la app funciona en local y **nada sale de tu PC sin que lo actives 
 1. Crea tu configuración local a partir del ejemplo:
    ```powershell
    Copy-Item config\settings.example.json config\settings.json
-
-```
+   ```
 
 2. Instala dependencias (Python 3.11+):
-```powershell
-pip install -e ".[dev]"
-
-```
-
+   ```powershell
+   pip install -e ".[dev]"
+   ```
 
 3. Ejecuta las comprobaciones del proyecto:
-```powershell
-pytest
-mypy
-node --check src/web/app.js
-
-```
-
+   ```powershell
+   pytest
+   mypy
+   node --check src/web/app.js
+   ```
 
 4. Arranca el servidor local:
-```powershell
-python src/server/ws_server.py
-
-```
-
+   ```powershell
+   python src/server/ws_server.py
+   ```
 
 5. Abre en tu navegador u OBS:
-* **Panel de Ingeniero / Post-Sesión:** `http://127.0.0.1:8765/`
-* **Overlay en vivo (fondo oscuro):** `http://127.0.0.1:8765/overlay`
-* **Overlay transparente para OBS:** `http://127.0.0.1:8765/overlay?transparent=1`
-
-
+   - **Panel de Ingeniero / Post-Sesión:** `http://127.0.0.1:8765/`
+   - **Overlay en vivo (fondo oscuro):** `http://127.0.0.1:8765/overlay`
+   - **Overlay transparente para OBS:** `http://127.0.0.1:8765/overlay?transparent=1`
 
 > **Probar sin el juego:** en `config/settings.json`, cambia `"active": "mock_replay"` dentro de `adapter` y arranca el servidor para generar vueltas de ejemplo. La versión instalada arranca siempre con AMS2.
 
 ## IA local y voz
 
-* **Ollama (local):** en *Taller → IA del ingeniero*, el perfil «Pista ligero» usa un modelo pequeño, limita el contexto y libera la memoria de vídeo al terminar la tanda.
-* **Voz:** en *Taller → Audio y Voz* puedes elegir entre voz de Windows, Google, Microsoft (Álvaro/Elvira) o **PiperHub** (local y sin internet; descarga los archivos `.onnx` y `.onnx.json` y se guardan en `%LOCALAPPDATA%\SimRaceEngineer\voices`).
+- **Ollama (local):** en *Taller → IA del ingeniero*, el perfil «Pista ligero» usa un modelo pequeño, limita el contexto y libera la memoria de vídeo al terminar la tanda.
+- **Voz:** en *Taller → Audio y Voz* puedes elegir entre voz de Windows, Google, Microsoft (Álvaro/Elvira) o **PiperHub** (local y sin internet; descarga los archivos `.onnx` y `.onnx.json` y se guardan en `%LOCALAPPDATA%\SimRaceEngineer\voices`).
 
 ## Empaquetado (Instalador Windows)
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File packaging\build_installer.ps1
-
 ```
 
 ## Documentación técnica
 
-* Arquitectura, flujo de datos, guía para añadir simuladores y diseño anti-alucinación: [docs/architecture.md](https://www.google.com/search?q=docs/architecture.md)
-* Referencia de posiciones de curva contrastada con [Lovely Track Data](https://github.com/Lovely-Sim-Racing/lovely-track-data).
+- Arquitectura, flujo de datos, guía para añadir simuladores y diseño anti-alucinación: [docs/architecture.md](docs/architecture.md)
+- Referencia de posiciones de curva contrastada con [Lovely Track Data](https://github.com/Lovely-Sim-Racing/lovely-track-data).
 
 ## Contacto y soporte
 
-* **Web:** [https://simraceengineer.com](https://simraceengineer.com)
-* **Contacto:** `contacto@simraceengineer.com`
+- **Web:** [https://simraceengineer.com](https://simraceengineer.com)
+- **Contacto:** `contacto@simraceengineer.com`
 
 ## Licencia
 
-Todos los derechos reservados (o sustituye esta línea por tu licencia elegida, p. ej. MIT).
-
-
-
-```
+Todos los derechos reservados.
