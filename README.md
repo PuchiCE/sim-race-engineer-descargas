@@ -37,7 +37,7 @@ Todo lo demás funciona sin él, y también puedes crear la carrera a mano en el
 
 ## Tus datos
 
-Tus vueltas y ajustes se guardan en tu PC. Lo que lleva tu nombre, como tus récords, vueltas y pegatinas, solo se comparte si tú quieres. Las fichas de coches que apuntas y los récords del mundo que enseña el juego se envían solos, sin tu nombre, después de aceptar el aviso de privacidad. Los puedes quitar cuando quieras. Algunas funciones que eliges tú, como las voces de Google o Microsoft, una IA en internet o hablar por la radio, pueden enviar texto o audio a esas empresas. Está todo explicado en [Privacidad](https://simraceengineer.com/privacidad).
+Tus vueltas y ajustes se guardan en tu PC. Lo que lleva tu nombre, como tus récords, vueltas y pegatinas, solo se comparte si tú quieres. Las fichas de coches que apuntas, los récords del mundo que enseña el juego y el ritmo de la IA que mide la app se envían solos, sin tu nombre, después de aceptar el aviso de privacidad. Los puedes quitar cuando quieras. Algunas funciones que eliges tú, como las voces de Google o Microsoft, una IA en internet o hablar por la radio, pueden enviar texto o audio a esas empresas. Está todo explicado en [Privacidad](https://simraceengineer.com/privacidad).
 
 ## Enlaces
 
