@@ -21,15 +21,17 @@ Necesitas Windows 11 y Automobilista 2.
 
 1. Descarga `SimRaceEngineer_Setup.exe` y ábrelo. Si Windows avisa de que no conoce el programa, pulsa **Más información** y **Ejecutar de todas formas**. Puedes elegir la carpeta o el disco donde instalarla.
 2. En Automobilista 2, entra en **Opciones → Sistema** y pon **Memoria compartida** en **Project CARS 2**. Sin esto, la app no recibe datos del juego.
-3. Abre la app, acepta el aviso de privacidad, di cómo te llamas y sal a pista. Cuando des una vuelta limpia, el ingeniero la toma como referencia y empieza con los consejos.
+3. Abre la app y acepta el aviso de privacidad. El ingeniero te guía de viva voz para elegir su voz, tu micrófono y, si quieres, una IA. Luego di cómo te llamas y sal a pista. Cuando des una vuelta limpia, el ingeniero la toma como referencia y empieza con los consejos.
 
-Para hablar con el ingeniero, asigna un botón del volante o una tecla en **Taller**, que es donde están los ajustes, y mantenlo pulsado mientras hablas.
+Para hablar con el ingeniero, mantén pulsada la tecla V o el botón del volante que elijas en **Portada → Voz e IA**. También puedes preguntarle cómo funciona la app. Los demás ajustes están en **Taller**.
+
+**Para grabarlo en OBS** sin el resto del PC, añade «Captura de audio de aplicación» y elige Sim Race Engineer.
 
 **Para actualizar,** descarga el instalador nuevo y ábrelo. La app te avisa en la Portada cuando hay una versión nueva; si tienes la 1.12 o una anterior, aún no avisa y tienes que descargarla aquí. Tus vueltas, monedas y ajustes no se pierden.
 
 ## Para que la app abra las carreras por ti
 
-En los retos contra la IA, la app puede crear la carrera y abrir el juego sola. Para eso tienes que instalar **Automobilista 2 - Dedicated Server**, que es oficial y gratis en Steam. Si te falta, en **Academia → Retos** hay un botón que abre su instalación.
+En los retos contra la IA, la app puede crear la carrera y abrir el juego sola. Para eso tienes que instalar **Automobilista 2 - Dedicated Server**, que es oficial y gratis en Steam. Si te falta, en **Academia → Retos** hay un botón que abre su instalación. Si ya lo tienes en otra carpeta, ahí mismo se lo dices a la app.
 
 Todo lo demás funciona sin él, y también puedes crear la carrera a mano en el juego.
 
