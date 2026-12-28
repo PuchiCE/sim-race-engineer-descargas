@@ -11,7 +11,7 @@ Es gratis y para entrenar no necesitas cuenta. Está en fase de pruebas, así qu
 - **Te guía en pista:** un pitido te marca dónde frenar y otro dónde acelerar, y el ingeniero te da consejos después de cada curva. Tú eliges cuánto habla, o le dices «modo foco» o «silencio».
 - **Te acompaña en carrera:** avisa de los coches que tienes al lado y de las banderas, y calcula la gasolina y las paradas.
 - **Te enseña dónde pierdes tiempo:** al terminar, compara cada curva con tu mejor vuelta, con tus mejores sectores o con la vuelta de un amigo.
-- **Te entrena:** 19 lecciones, retos contra la IA y preparación para tu campeonato. Con ellos ganas monedas para un álbum de pegatinas. También puedes comparar tus tiempos con los de otros pilotos.
+- **Te entrena:** 23 lecciones, retos contra la IA y preparación para tu campeonato. Con ellos ganas monedas para un álbum de pegatinas. También puedes comparar tus tiempos con los de otros pilotos.
 - **Te ayuda con el coche:** te pregunta qué notas y te propone los cambios de setup de uno en uno.
 - **Se adapta a tu pantalla:** pone sobre el juego las ventanas que elijas (delta, pedales, neumáticos, trazada...). Con gafas de VR, funciona solo con sonido.
 
@@ -21,9 +21,9 @@ Necesitas Windows 11 y Automobilista 2.
 
 1. Descarga `SimRaceEngineer_Setup.exe` y ábrelo. Si Windows avisa de que no conoce el programa, pulsa **Más información** y **Ejecutar de todas formas**. Puedes elegir la carpeta o el disco donde instalarla.
 2. En Automobilista 2, entra en **Opciones → Sistema** y pon **Memoria compartida** en **Project CARS 2**. Sin esto, la app no recibe datos del juego.
-3. Abre la app y acepta el aviso de privacidad. El ingeniero te guía de viva voz para elegir su voz, tu micrófono y, si quieres, una IA. Luego di cómo te llamas y sal a pista. Cuando des una vuelta limpia, el ingeniero la toma como referencia y empieza con los consejos.
+3. Abre la app y acepta el aviso de privacidad. El ingeniero te guía de viva voz para elegir su voz, tu micrófono y, si quieres, una IA, que puede funcionar en tu PC sin instalar nada aparte. Luego di cómo te llamas y sal a pista. Cuando des una vuelta limpia, el ingeniero la toma como referencia y empieza con los consejos.
 
-Para hablar con el ingeniero, mantén pulsada la tecla V o el botón del volante que elijas en **Portada → Voz e IA**. También puedes preguntarle cómo funciona la app. Los demás ajustes están en **Taller**.
+Para hablar con el ingeniero, mantén pulsada la tecla V o el botón del volante que elijas en **Portada → Voz e IA**. También puedes manejar la app hablando («abre la hoja», «llévame a la lección del día»), preguntarle cómo funciona o callarlo con «cállate». Los demás ajustes están en **Taller**.
 
 **Para grabarlo en OBS** sin el resto del PC, añade «Captura de audio de aplicación» y elige Sim Race Engineer.
 
@@ -37,7 +37,7 @@ Todo lo demás funciona sin él, y también puedes crear la carrera a mano en el
 
 ## Tus datos
 
-Tus vueltas y ajustes se guardan en tu PC. Lo que lleva tu nombre, como tus récords, vueltas y pegatinas, solo se comparte si tú quieres. Las fichas de coches que apuntas, los récords del mundo que enseña el juego y el ritmo de la IA que mide la app se envían solos, sin tu nombre, después de aceptar el aviso de privacidad. Los puedes quitar cuando quieras. Algunas funciones que eliges tú, como las voces de Google o Microsoft, una IA en internet o hablar por la radio, pueden enviar texto o audio a esas empresas. Está todo explicado en [Privacidad](https://simraceengineer.com/privacidad).
+Tus vueltas y ajustes se guardan en tu PC. Lo que lleva tu nombre, como tus récords, vueltas y tu colección de pegatinas, solo se comparte si tú quieres. Las fichas de coches que apuntas, los récords del mundo que enseña el juego y el ritmo de la IA que mide la app se envían solos, sin tu nombre, después de aceptar el aviso de privacidad. Los puedes quitar cuando quieras. Algunas funciones que eliges tú, como las voces de Google o Microsoft, una IA en internet o hablar por la radio, pueden enviar texto o audio a esas empresas. Está todo explicado en [Privacidad](https://simraceengineer.com/privacidad).
 
 ## Enlaces
 
