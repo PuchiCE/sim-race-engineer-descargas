@@ -11,13 +11,13 @@ Es gratis y para entrenar no necesitas cuenta. Está en fase de pruebas, así qu
 - **Te guía en pista:** un pitido te marca dónde frenar y otro dónde acelerar, y el ingeniero te da consejos después de cada curva. Tú eliges cuánto habla, o le dices «modo foco» o «silencio».
 - **Te acompaña en carrera:** avisa de los coches que tienes al lado y de las banderas, y calcula la gasolina y las paradas.
 - **Te enseña dónde pierdes tiempo:** al terminar, compara cada curva con tu mejor vuelta, con tus mejores sectores o con la vuelta de un amigo.
-- **Te entrena:** 23 lecciones, retos contra la IA y preparación para tu campeonato. Con ellos ganas monedas para un álbum de pegatinas. También puedes comparar tus tiempos con los de otros pilotos.
-- **Te ayuda con el coche:** te pregunta qué notas y te propone los cambios de setup de uno en uno.
+- **Te entrena:** 23 lecciones, retos contra la IA y preparación para tu campeonato. Di «prepárame un entreno» y te propone qué toca. Con ellos ganas monedas para un álbum de pegatinas. También puedes comparar tus vueltas, curva a curva, con las de otros pilotos.
+- **Te ayuda con el coche:** te pregunta qué notas y te propone los cambios de setup de uno en uno. Con el TC, el ABS y el reparto de frenada hacéis pruebas de 3 vueltas para ver si ganas tiempo.
 - **Se adapta a tu pantalla:** pone sobre el juego las ventanas que elijas (delta, pedales, neumáticos, trazada...). Con gafas de VR, funciona solo con sonido.
 
 ## Instalación
 
-Necesitas Windows 11 y Automobilista 2.
+Necesitas Windows 10 u 11 y Automobilista 2.
 
 1. Descarga `SimRaceEngineer_Setup.exe` y ábrelo. Si Windows avisa de que no conoce el programa, pulsa **Más información** y **Ejecutar de todas formas**. Puedes elegir la carpeta o el disco donde instalarla.
 2. En Automobilista 2, entra en **Opciones → Sistema** y pon **Memoria compartida** en **Project CARS 2**. Sin esto, la app no recibe datos del juego.
@@ -37,7 +37,7 @@ Todo lo demás funciona sin él, y también puedes crear la carrera a mano en el
 
 ## Tus datos
 
-Tus vueltas y ajustes se guardan en tu PC. Lo que lleva tu nombre, como tus récords, vueltas y tu colección de pegatinas, solo se comparte si tú quieres. Las fichas de coches que apuntas, los récords del mundo que enseña el juego y el ritmo de la IA que mide la app se envían solos, sin tu nombre, después de aceptar el aviso de privacidad. Los puedes quitar cuando quieras. Algunas funciones que eliges tú, como las voces de Google o Microsoft, una IA en internet o hablar por la radio, pueden enviar texto o audio a esas empresas. Está todo explicado en [Privacidad](https://simraceengineer.com/privacidad).
+Tus vueltas y ajustes se guardan en tu PC. Lo que lleva tu nombre, como tus récords, tus vueltas con su telemetría y tu colección de pegatinas, solo se comparte si tú quieres. Las fichas de coches que apuntas, los récords del mundo que enseña el juego y el ritmo de la IA que mide la app se envían solos, sin tu nombre, después de aceptar el aviso de privacidad. Los puedes quitar cuando quieras. Algunas funciones que eliges tú, como las voces de Google o Microsoft, una IA en internet o hablar por la radio, pueden enviar texto o audio a esas empresas. Está todo explicado en [Privacidad](https://simraceengineer.com/privacidad).
 
 ## Enlaces
 
