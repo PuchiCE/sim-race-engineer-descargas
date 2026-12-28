@@ -8,11 +8,11 @@ Es gratis y para entrenar no necesitas cuenta. Está en fase de pruebas, así qu
 
 ## Qué hace
 
-- **Te guía en pista:** un pitido te marca dónde frenar y otro dónde acelerar, y el ingeniero te da consejos después de cada curva. Tú eliges cuánto habla, o le dices «modo foco» o «silencio».
-- **Te acompaña en carrera:** avisa de los coches que tienes al lado y de las banderas, y calcula la gasolina y las paradas.
+- **Te guía en pista:** un pitido te marca dónde frenar y otro dónde acelerar, y el ingeniero te da sus consejos antes de llegar a cada curva. También puedes marcar los carteles de distancia con un botón o decirle dónde frenas, y te lo recuerda. Tú eliges cuánto habla, o le dices «modo foco» o «silencio».
+- **Te acompaña en carrera:** avisa de los coches que tienes al lado y de las banderas, calcula la gasolina y las paradas, y te recuerda el límite de boxes.
 - **Te enseña dónde pierdes tiempo:** al terminar, compara cada curva con tu mejor vuelta, con tus mejores sectores o con la vuelta de un amigo.
-- **Te entrena:** 23 lecciones, retos contra la IA y preparación para tu campeonato. Di «prepárame un entreno» y te propone qué toca. Con ellos ganas monedas para un álbum de pegatinas. También puedes comparar tus vueltas, curva a curva, con las de otros pilotos.
-- **Te ayuda con el coche:** te pregunta qué notas y te propone los cambios de setup de uno en uno. Con el TC, el ABS y el reparto de frenada hacéis pruebas de 3 vueltas para ver si ganas tiempo.
+- **Te entrena:** 23 lecciones con dibujos animados, retos contra la IA y preparación para tu campeonato. Di «prepárame un entreno» y te propone qué toca. Con ellos ganas monedas para un álbum de pegatinas. También puedes comparar tus vueltas con las de otros pilotos y salir a rodar contra la vuelta de un amigo.
+- **Te ayuda con el coche:** te pregunta qué notas y te propone los cambios de setup de uno en uno. Con el TC, el ABS y el reparto de frenada hacéis pruebas de 3 vueltas para ver si ganas tiempo, y recuerda con qué ibas mejor.
 - **Se adapta a tu pantalla:** pone sobre el juego las ventanas que elijas (delta, pedales, neumáticos, trazada...). Con gafas de VR, funciona solo con sonido.
 
 ## Instalación
