@@ -17,7 +17,7 @@ Es gratis y para entrenar no necesitas cuenta. Está en fase de pruebas, así qu
 
 ## Instalación
 
-Necesitas Windows 11 y Automobilista 2.
+Necesitas Windows 10 u 11 y Automobilista 2.
 
 1. Descarga `SimRaceEngineer_Setup.exe` y ábrelo. Si Windows avisa de que no conoce el programa, pulsa **Más información** y **Ejecutar de todas formas**. Puedes elegir la carpeta o el disco donde instalarla.
 2. En Automobilista 2, entra en **Opciones → Sistema** y pon **Memoria compartida** en **Project CARS 2**. Sin esto, la app no recibe datos del juego.
