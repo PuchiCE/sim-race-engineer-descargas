@@ -51,6 +51,14 @@ Algunas funciones que eliges tú, como las voces de Google o Microsoft o hablar 
 - [Sugerencias y fallos](https://simraceengineer.com/sugerencias), sin cuenta y de forma anónima
 - [Donar](https://ko-fi.com/puchi_ce), para ayudar a pagar la web
 
+## El código
+
+El código, los textos y los dibujos de Sim Race Engineer son de su titular. Nadie puede copiarlos, modificarlos ni usarlos en otro proyecto sin su consentimiento.
+
+Ahora mismo solo lo tiene la comunidad No Grip Motorsport ([nogrip.es](https://nogrip.es/)). Para pedirlo, escribe a contacto@simraceengineer.com.
+
+Las piezas hechas por otros conservan su propia licencia.
+
 ---
 
 Todos los derechos reservados. [Condiciones de uso](https://simraceengineer.com/condiciones).
